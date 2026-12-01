@@ -4,7 +4,7 @@
   "goal": {
     "exam": "APCS",
     "target_level": "初級",
-    "target_year_month": "2027-01/03",
+    "target_year_month": "2027-01",
     "exact_exam_date": null
   },
   "teaching_sessions": [
@@ -32,7 +32,19 @@
       "homework": "Q4, Q5 練習題",
       "homework_status": "pending",
       "next_class": "建議檢討 Q4、Q5 練習題，複習輸入、變數與資料型態轉換，並銜接基本運算子及運算式練習。"
-    }
+    },
+    {
+  "date": "2026-11-29",
+  "platform": "本機",
+  "planned_questions": "ZeroJudge 題目練習",
+  "completed_questions": "ZeroJudge 題目練習、布林值與運算子",
+  "pending_questions": "進階問題、格式化輸出剩餘內容",
+  "student_issue": "目前無明顯學習問題，學生理解能力及學習進度良好。",
+  "teaching_note": "本堂課主要講解布林值、算術運算子、比較運算子及邏輯運算子，並透過 ZeroJudge 題目進行練習。由於學生學習進度良好，提前進入下一堂課的格式化輸出單元，目前已完成該單元約 10% 的內容。",
+  "homework": "",
+  "homework_status": "pending",
+  "next_class": "接續格式化輸出單元，完成剩餘約 90% 的教學內容，並安排相關程式練習及進階題目，以確認學生的理解與應用能力。"
+}
 
   ]
 }
