@@ -44,6 +44,18 @@
   "homework": "",
   "homework_status": "pending",
   "next_class": "接續格式化輸出單元，完成剩餘約 90% 的教學內容，並安排相關程式練習及進階題目，以確認學生的理解與應用能力。"
+},
+{
+  "date": "2026-12-06",
+  "platform": "本機",
+  "planned_questions": "完成格式化輸出單元、條件判斷教學及 ZeroJudge 14 題練習",
+  "completed_questions": "格式化輸出、條件判斷（if、elif、else）及 ZeroJudge 14 題（a799、n698、o254、c294、a006、a053、c382、d058、d064、d066、d067、d068、d460、d507），所有題目均成功提交並取得 AC（Accepted）。",
+  "pending_questions": "無",
+  "student_issue": "目前無明顯學習問題，學生對格式化輸出及條件判斷的理解與應用能力良好，並能順利完成所有指定練習題目。",
+  "teaching_note": "本堂課完成剩餘的格式化輸出教學內容，並講解條件判斷語法 if、elif、else，以及不同條件下的程式執行邏輯。剩餘課堂時間安排學生進行 ZeroJudge 14 題實作練習，以加強條件判斷及綜合程式設計能力。學生順利完成所有指定題目，且提交結果均為 AC，整體學習進度及表現良好。",
+  "homework": "複習本堂課所學的格式化輸出、條件判斷（if、elif、else）及相關 ZeroJudge 練習題目。",
+  "homework_status": "pending",
+  "next_class": "複習格式化輸出與條件判斷，確認學生的理解程度後，進入下一個教學單元。"
 }
 
   ]
